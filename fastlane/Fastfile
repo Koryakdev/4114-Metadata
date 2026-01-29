@@ -114,10 +114,10 @@ platform :ios do
         add_id_info_uses_idfa: true
       },
       app_review_information: {
-        first_name: "Hanna",
-        last_name: "Voloshyuk",
-        phone_number: "+380687669965",
-        email_address: "sokpartgov765@gmail.com"
+        first_name: "Svitlana",
+        last_name: "Koryak",
+        phone_number: "+380955525732",
+        email_address: "isaacmurrayaau@outlook.com"
       },
       reject_if_possible: false,
       run_precheck_before_submit: true,
@@ -128,6 +128,7 @@ platform :ios do
     )
   end
 end
+
 
 
 
